@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سفريات - اكتشف أجمل الوجهات السياحية</title>
+  
+  <!-- مقاييس SEO الأساسية -->
+  <meta name="description" content="سفريات - نحن وجهتك الأولى لتنظيم رحلاتك واكتشاف العالم بأفضل الأسعار وأرقى الخدمات السياحية التي تضمن لك الراحة والمتعة.">
+  <meta name="keywords" content="سياحة, سفر, حجوزات طيران, فنادق, رحلات, تأشيرات, مرشد سياحي">
+  
+  <!-- Google Fonts: Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Bootstrap 5 RTL -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="80">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <i class="fa-solid fa-plane-departure ms-2 d-inline-block"></i>سفريات
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="تبديل التنقل">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="#home">الرئيسية</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#destinations">الرحلات</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#services">الخدمات</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">من نحن</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">تواصل معنا</a>
+          </li>
+        </ul>
+        <a href="#contact" class="btn btn-primary ms-lg-3 mt-3 mt-lg-0 rounded-pill px-4 shadow-sm">احجز الآن</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container relative-z">
+        <h1 class="animate-fade-up">اكتشف أجمل الوجهات السياحية معنا</h1>
+        <p class="animate-fade-up delay-1">نقدم أفضل العروض والرحلات بأعلى جودة وأسعار تنافسية لتستمتع بعطلة لا تُنسى ولحظات مليئة بالشغف والمغامرة.</p>
+        <div class="d-flex justify-content-center gap-3 mt-4 animate-fade-up delay-2 flex-wrap">
+            <a href="#contact" class="btn btn-primary btn-lg px-5 py-2 rounded-pill shadow-sm">احجز الآن</a>
+            <a href="#destinations" class="btn btn-secondary btn-lg px-5 py-2 rounded-pill shadow-sm">اكتشف المزيد</a>
+        </div>
+    </div>
+  </section>
+
+  <!-- Popular Destinations Section -->
+  <section id="destinations" class="section-padding bg-light">
+    <div class="container">
+      <div class="section-title">
+        <h2>الوجهات السياحية الشهيرة</h2>
+        <p class="text-muted mt-2 fs-5">اختر من بين أفضل الوجهات حول العالم وابدأ مغامرتك القادمة</p>
+      </div>
+      
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card destination-card h-100">
+            <div class="card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" class="card-img-top w-100" alt="دبي">
+              <span class="badge bg-secondary position-absolute top-0 start-0 m-3 p-2 fs-6 shadow-sm">خصم 20%</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="card-title fw-bold mb-0">دبي، الإمارات</h4>
+                <div class="rating text-warning bg-warning bg-opacity-10 px-2 py-1 rounded">
+                  <i class="fa-solid fa-star"></i> 4.9
+                </div>
+              </div>
+              <p class="card-text text-muted mb-4">استكشف أعلى ناطحة سحاب وتسوق في أكبر المراكز التجارية في العالم مع باقة إقامة فاخرة.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center border-top pt-3">
+                <span class="card-price">350 $</span>
+                <a href="#contact" class="btn btn-outline-primary rounded-pill px-4">تفاصيل وعروض</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card destination-card h-100">
+            <div class="card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1539617546058-a846c5fc26e5?auto=format&fit=crop&w=800&q=80" class="card-img-top w-100" alt="إسطنبول">
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="card-title fw-bold mb-0">إسطنبول، تركيا</h4>
+                <div class="rating text-warning bg-warning bg-opacity-10 px-2 py-1 rounded">
+                  <i class="fa-solid fa-star"></i> 4.8
+                </div>
+              </div>
+              <p class="card-text text-muted mb-4">مدينة تجمع بين عراقة التاريخ وجمال الطبيعة على ضفاف البوسفور بمزيج ثقافي لا يقارن.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center border-top pt-3">
+                <span class="card-price">280 $</span>
+                <a href="#contact" class="btn btn-outline-primary rounded-pill px-4">تفاصيل وعروض</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-lg-4 col-md-6 mx-auto">
+          <div class="card destination-card h-100">
+            <div class="card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1549877452-9c387954fbc2?auto=format&fit=crop&w=800&q=80" class="card-img-top w-100" alt="المالديف">
+              <span class="badge bg-primary position-absolute top-0 start-0 m-3 p-2 fs-6 shadow-sm">الأكثر طلباً</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="card-title fw-bold mb-0">جزر المالديف</h4>
+                <div class="rating text-warning bg-warning bg-opacity-10 px-2 py-1 rounded">
+                  <i class="fa-solid fa-star"></i> 5.0
+                </div>
+              </div>
+              <p class="card-text text-muted mb-4">استرخِ في منتجعات فاخرة فوق المياه الكريستالية الصافية الساحرة واستمتع بعطلة رومانسية.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center border-top pt-3">
+                <span class="card-price">850 $</span>
+                <a href="#contact" class="btn btn-outline-primary rounded-pill px-4">تفاصيل وعروض</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section-padding">
+    <div class="container">
+      <div class="section-title">
+        <h2>أفضل الخدمات السياحية</h2>
+        <p class="text-muted mt-2 fs-5">نوفر لك كل ما تحتاجه لرحلة مريحة وآمنة وبأفضل التقنيات</p>
+      </div>
+      
+      <div class="row g-4 text-center">
+        <!-- Service 1 -->
+        <div class="col-xl-4 col-md-6">
+          <div class="service-box h-100">
+            <div class="service-icon">
+              <i class="fa-solid fa-plane"></i>
+            </div>
+            <h4 class="fw-bold mb-3 z-content">حجوزات طيران</h4>
+            <p class="text-muted z-content">نوفر أفضل أسعار تذاكر الطيران على كافة الخطوط الجوية حول العالم بثوانٍ.</p>
+          </div>
+        </div>
+        <!-- Service 2 -->
+        <div class="col-xl-4 col-md-6">
+          <div class="service-box h-100">
+            <div class="service-icon">
+              <i class="fa-solid fa-hotel"></i>
+            </div>
+            <h4 class="fw-bold mb-3 z-content">حجوزات فندقية</h4>
+            <p class="text-muted z-content">خيارات واسعة من الفنادق والمنتجعات تناسب جميع الميزانيات والأذواق.</p>
+          </div>
+        </div>
+        <!-- Service 3 -->
+        <div class="col-xl-4 col-md-6">
+          <div class="service-box h-100">
+            <div class="service-icon">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <h4 class="fw-bold mb-3 z-content">مرشدون سياحيون</h4>
+            <p class="text-muted z-content">مرشدون محترفون يتحدثون لغتك لجعل جولتك مليئة بالمعلومات والمتعة.</p>
+          </div>
+        </div>
+        <!-- Service 4 -->
+        <div class="col-xl-4 col-md-6">
+          <div class="service-box h-100">
+            <div class="service-icon">
+              <i class="fa-solid fa-passport"></i>
+            </div>
+            <h4 class="fw-bold mb-3 z-content">استخراج تأشيرات</h4>
+            <p class="text-muted z-content">نساعدك في استخراج كافة أوراق السفر والتأشيرات السياحية بسرعة وسهولة.</p>
+          </div>
+        </div>
+        <!-- Service 5 -->
+        <div class="col-xl-4 col-md-6">
+          <div class="service-box h-100">
+            <div class="service-icon">
+              <i class="fa-solid fa-car"></i>
+            </div>
+            <h4 class="fw-bold mb-3 z-content">تأمين المواصلات</h4>
+            <p class="text-muted z-content">خدمات نقل آمنة من وإلى المطار، وتأجير سيارات بأسعار مميزة.</p>
+          </div>
+        </div>
+        <!-- Service 6 -->
+        <div class="col-xl-4 col-md-6">
+          <div class="service-box h-100">
+            <div class="service-icon">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h4 class="fw-bold mb-3 z-content">تأمين السفر</h4>
+            <p class="text-muted z-content">برامج تأمين صحي شاملة أثناء السفر لضمان سلامتك وسلامة عائلتك.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="section-padding bg-light">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80" alt="عن الشركة" class="img-fluid about-img w-100">
+            <div class="experience-badge d-none d-md-flex">
+              <h3 class="fw-bold mb-0">15+</h3>
+              <span class="fs-5">سنة من<br>الخبرة</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="ps-lg-4 text-start rtl-fix">
+            <div class="d-inline-flex align-items-center gap-2 mb-2 text-primary font-weight-bold">
+                <span class="bg-primary text-white p-1 rounded-circle"><i class="fa-solid fa-circle-info fa-xs"></i></span>
+                <h6 class="fw-bold mb-0 text-uppercase">من نحن</h6>
+            </div>
+            <h2 class="fw-bold mb-4 display-6">شريكك الموثوق في كل رحلاتك ومغامراتك</h2>
+            <p class="text-muted mb-4 fs-5 lh-lg">
+              نحن شركة سياحية رائدة متخصصة في تقديم برامج سياحية متكاملة، نسعى دائمًا تلبية طموحات وتوقعات عملائنا من خلال تقديم خدمات سفر راقية وبأسعار تنافسية. نؤمن بأن السفر يجب أن يكون متعة لا تُنسى ولذلك نهتم بأدق التفاصيل.
+            </p>
+            
+            <div class="row g-4 mb-4 mt-2">
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center">
+                  <div class="icon-circle bg-primary bg-opacity-10 text-primary me-3 ms-0 ms-sm-3 float-start">
+                    <i class="fa-solid fa-check"></i>
+                  </div>
+                  <div>
+                    <h5 class="fw-bold mb-0">أفضل الأسعار</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center">
+                  <div class="icon-circle bg-primary bg-opacity-10 text-primary me-3 ms-0 ms-sm-3 float-start">
+                    <i class="fa-solid fa-check"></i>
+                  </div>
+                  <div>
+                    <h5 class="fw-bold mb-0">خدمة موثوقة</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center">
+                  <div class="icon-circle bg-primary bg-opacity-10 text-primary me-3 ms-0 ms-sm-3 float-start">
+                    <i class="fa-solid fa-check"></i>
+                  </div>
+                  <div>
+                    <h5 class="fw-bold mb-0">دعم فني 24/7</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center">
+                  <div class="icon-circle bg-primary bg-opacity-10 text-primary me-3 ms-0 ms-sm-3 float-start">
+                    <i class="fa-solid fa-check"></i>
+                  </div>
+                  <div>
+                    <h5 class="fw-bold mb-0">فريق محترف</h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <a href="#contact" class="btn btn-primary px-5 py-3 rounded-pill mt-4 shadow-sm fs-5">اعرف المزيد عن خدماتنا</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-title">
+        <h2>آراء عملائنا السعداء</h2>
+        <p class="text-muted mt-2 fs-5">ماذا يقول عملاؤنا عن تجاربهم وتطلعاتهم معنا</p>
+      </div>
+      
+      <div class="row g-4">
+        <!-- Testimonial 1 -->
+        <div class="col-md-4">
+          <div class="testimonial-card h-100">
+            <i class="fa-solid fa-quote-right display-4 opacity-10 text-primary mb-3"></i>
+            <p class="text-muted mb-4 fs-5 font-italic">"تجربتي معهم كانت استثنائية! تنظيم رائع، اهتمام بالتفاصيل، وأسعار ممتازة. أنصح الجميع بالتعامل معهم لرحلة خالية من المتاعب ولذكريات جميلة تخلّد."</p>
+            <div class="d-flex align-items-center justify-content-center border-top pt-4">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="أحمد محمد" class="rounded-circle me-3 border border-3 border-light shadow-sm" width="65" height="65">
+              <div class="text-start me-3">
+                <h5 class="fw-bold mb-1">أحمد محمد</h5>
+                <small class="text-primary fw-bold">رجل أعمال</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Testimonial 2 -->
+        <div class="col-md-4">
+          <div class="testimonial-card h-100">
+            <i class="fa-solid fa-quote-right display-4 opacity-10 text-primary mb-3"></i>
+            <p class="text-muted mb-4 fs-5 font-italic">"حجزت رحلة شهر العسل للمالديف عن طريقهم، وكانت أروع رحلة، كل شيء كان مرتب بدقة والمنتجع كان خيالي ومريح للأعصاب جداً."</p>
+            <div class="d-flex align-items-center justify-content-center border-top pt-4">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="فاطمة علي" class="rounded-circle me-3 border border-3 border-light shadow-sm" width="65" height="65">
+              <div class="text-start me-3">
+                <h5 class="fw-bold mb-1">فاطمة علي</h5>
+                <small class="text-primary fw-bold">طبيبة أسنان</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Testimonial 3 -->
+        <div class="col-md-4">
+          <div class="testimonial-card h-100">
+            <i class="fa-solid fa-quote-right display-4 opacity-10 text-primary mb-3"></i>
+            <p class="text-muted mb-4 fs-5 font-italic">"خدمة العملاء لديهم سريعة وممتازة. واجهت مشكلة بسيطة في المطار وتم حلها في دقائق بفضل تواصلهم المباشر والفوري. شكراً لكم!"</p>
+            <div class="d-flex align-items-center justify-content-center border-top pt-4">
+              <img src="https://randomuser.me/api/portraits/men/85.jpg" alt="خالد عبد الله" class="rounded-circle me-3 border border-3 border-light shadow-sm" width="65" height="65">
+              <div class="text-start me-3">
+                <h5 class="fw-bold mb-1">خالد عبد الله</h5>
+                <small class="text-primary fw-bold">مهندس برمجيات</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section-padding bg-light">
+    <div class="container">
+      <div class="section-title">
+        <h2>تواصل معنا الان</h2>
+        <p class="text-muted mt-2 fs-5">نحن هنا للإجابة على جميع استفساراتك وتلبية كافة متطلباتك</p>
+      </div>
+      
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <div class="contact-info bg-white p-5 rounded-4 shadow-lg h-100 position-relative overflow-hidden">
+            <div class="contact-bg-shape"></div>
+            <h3 class="fw-bold mb-4 position-relative z-1 text-primary">معلومات التواصل</h3>
+            
+            <div class="d-flex align-items-center mb-4 position-relative z-1">
+              <div class="icon-circle bg-light text-primary me-0 ms-3 float-start shadow-sm flex-shrink-0">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <h5 class="fw-bold mb-1">العنوان</h5>
+                <p class="text-muted mb-0 fs-6">شارع العليا، الرياض، المملكة العربية السعودية</p>
+              </div>
+            </div>
+            
+            <div class="d-flex align-items-center mb-4 position-relative z-1">
+              <div class="icon-circle bg-light text-primary me-0 ms-3 float-start shadow-sm flex-shrink-0">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <h5 class="fw-bold mb-1">رقم الهاتف</h5>
+                <p class="text-muted mb-0 fs-6" dir="ltr">+966 50 123 4567</p>
+              </div>
+            </div>
+            
+            <div class="d-flex align-items-center mb-4 position-relative z-1">
+              <div class="icon-circle bg-light text-primary me-0 ms-3 float-start shadow-sm flex-shrink-0">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <h5 class="fw-bold mb-1">البريد الإلكتروني</h5>
+                <p class="text-muted mb-0 fs-6">info@travelagency.com</p>
+              </div>
+            </div>
+            
+            <hr class="my-5 position-relative z-1 opacity-25">
+            
+            <h5 class="fw-bold mb-3 position-relative z-1">تابعنا على شبكات التواصل</h5>
+            <div class="social-icons d-flex justify-content-start gap-3 position-relative z-1">
+              <a href="#" class="shadow-sm"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" class="shadow-sm"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#" class="shadow-sm"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" class="shadow-sm"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-7">
+          <div class="contact-form bg-white p-5 rounded-4 shadow-lg h-100">
+            <h3 class="fw-bold mb-4 text-primary">أرسل لنا رسالة</h3>
+            <form>
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <div class="form-floating">
+                    <input type="text" class="form-control bg-light border-0" id="name" placeholder="الاسم الكامل">
+                    <label for="name">الاسم الكامل</label>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-floating">
+                    <input type="email" class="form-control bg-light border-0" id="email" placeholder="البريد الإلكتروني">
+                    <label for="email">البريد الإلكتروني</label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-floating">
+                    <input type="text" class="form-control bg-light border-0" id="subject" placeholder="الموضوع">
+                    <label for="subject">الموضوع</label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-floating">
+                    <textarea class="form-control bg-light border-0" placeholder="اكتب رسالتك هنا" id="message" style="height: 180px"></textarea>
+                    <label for="message">الرسالة</label>
+                  </div>
+                </div>
+                <div class="col-12 mt-4">
+                  <button type="button" class="btn btn-primary btn-lg w-100 rounded-pill py-3 px-5 shadow-sm fs-5">إرسال الرسالة <i class="fa-solid fa-paper-plane ms-2"></i></button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-5 mb-5">
+        <div class="col-lg-4 col-md-6">
+          <h3 class="text-white fw-bold mb-4 d-flex align-items-center">
+            <i class="fa-solid fa-plane-departure text-primary ms-3 bg-white p-2 rounded-circle shadow-sm"></i>
+            سفريات
+          </h3>
+          <p class="text-secondary mb-4 pe-lg-4 fs-6 lh-lg">نحن وجهتك الأولى لتنظيم رحلاتك واكتشاف العالم بأفضل الأسعار وأرقى الخدمات السياحية التي تضمن لك الراحة والمتعة.</p>
+        </div>
+        
+        <div class="col-lg-2 col-md-6">
+          <h4 class="text-white fw-bold mb-4 position-relative pb-2 section-title-footer">روابط سريعة</h4>
+          <ul class="list-unstyled footer-links fs-6">
+            <li class="mb-3"><a href="#home"><i class="fa-solid fa-chevron-left fa-xs ms-2 text-primary"></i> الرئيسية</a></li>
+            <li class="mb-3"><a href="#destinations"><i class="fa-solid fa-chevron-left fa-xs ms-2 text-primary"></i> الرحلات</a></li>
+            <li class="mb-3"><a href="#services"><i class="fa-solid fa-chevron-left fa-xs ms-2 text-primary"></i> الخدمات</a></li>
+            <li class="mb-3"><a href="#about"><i class="fa-solid fa-chevron-left fa-xs ms-2 text-primary"></i> من نحن</a></li>
+            <li class="mb-3"><a href="#contact"><i class="fa-solid fa-chevron-left fa-xs ms-2 text-primary"></i> تواصل معنا</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <h4 class="text-white fw-bold mb-4 position-relative pb-2 section-title-footer">أشهر الوجهات</h4>
+          <ul class="list-unstyled footer-links fs-6">
+            <li class="mb-3"><a href="#"><i class="fa-solid fa-chevron-left fa-xs ms-2 text-primary"></i> قارة أوروبا</a></li>
+            <li class="mb-3"><a href="#"><i class="fa-solid fa-chevron-left fa-xs ms-2 text-primary"></i> الشرق الأوسط</a></li>
+            <li class="mb-3"><a href="#"><i class="fa-solid fa-chevron-left fa-xs ms-2 text-primary"></i> جنوب شرق آسيا</a></li>
+            <li class="mb-3"><a href="#"><i class="fa-solid fa-chevron-left fa-xs ms-2 text-primary"></i> جزر أفريقيا</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <h4 class="text-white fw-bold mb-4 position-relative pb-2 section-title-footer">النشرة البريدية</h4>
+          <p class="text-secondary mb-4 fs-6">اشترك في نشرتنا البريدية ليصلك أحدث العروض والخصومات على رحلاتك المستقبلية.</p>
+          <div class="input-group mb-3 bg-white p-1 rounded-pill overflow-hidden shadow-sm" dir="ltr">
+            <button class="btn btn-primary rounded-pill px-4 m-1 shadow-sm" type="button" id="button-addon1">اشترك الآن</button>
+            <input type="text" class="form-control border-0 text-end shadow-none bg-transparent" placeholder="بريدك الإلكتروني" aria-label="البريد" aria-describedby="button-addon1">
+          </div>
+        </div>
+      </div>
+      
+      <div class="row align-items-center border-top border-secondary pt-4 mt-2">
+        <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+          <p class="text-secondary mb-0 fw-bold">&copy; 2026 جميع الحقوق محفوظة لشركة <span class="text-white">سفريات</span>.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <div class="footer-social d-inline-flex gap-2">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom Script for Navbar scrolling effect -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function(){
+      var navbar = document.getElementById('mainNavbar');
+      
+      window.addEventListener('scroll', function() {
+          if (window.scrollY > 80) {
+            navbar.classList.add('scrolled', 'shadow-sm', 'navbar-light');
+            navbar.classList.remove('navbar-dark');
+          } else {
+            navbar.classList.remove('scrolled', 'shadow-sm', 'navbar-light');
+            navbar.classList.add('navbar-dark');
+          } 
+      });
+
+      // إغلاق القائمة في الموبايل عند الضغط على رابط
+      var navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+      var bsCollapse = new bootstrap.Collapse(document.getElementById('navbarNav'), {toggle:false});
+      navLinks.forEach(function(l) {
+        l.addEventListener('click', function() {
+          if(window.innerWidth < 992) {
+             bsCollapse.hide();
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
